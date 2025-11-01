@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/stepupinstitute/static/css/main.c3ff8b4d.css",
+    "main.js": "/stepupinstitute/static/js/main.2d48860a.js",
+    "static/js/453.4dfab128.chunk.js": "/stepupinstitute/static/js/453.4dfab128.chunk.js",
+    "index.html": "/stepupinstitute/index.html",
+    "main.c3ff8b4d.css.map": "/stepupinstitute/static/css/main.c3ff8b4d.css.map",
+    "main.2d48860a.js.map": "/stepupinstitute/static/js/main.2d48860a.js.map",
+    "453.4dfab128.chunk.js.map": "/stepupinstitute/static/js/453.4dfab128.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c3ff8b4d.css",
+    "static/js/main.2d48860a.js"
+  ]
+}
